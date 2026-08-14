@@ -1,0 +1,24 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# PyTorch checkpoints and experimental outputs
+checkpoints_*/
+results_*/
+*.pth
+*.npy
+*.png
+*.yaml
+
+# Exclude specific non-code / large files
+datasets/
+context.md
+*.docx
+
+# Environment and logs
+.env
+*.log
+.vscode/
+.idea/
+.gemini/
